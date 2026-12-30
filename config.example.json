@@ -1,0 +1,11 @@
+{
+  "strategy": "fallback",
+  "timeout": 20,
+  "max_attempts": 3,
+  "providers": [
+    {"name": "gemini", "kind": "gemini", "model": "gemini-3.5-flash-lite", "base_url": "https://generativelanguage.googleapis.com/v1beta", "supports_images": true,
+     "keys": [{"env": "GEMINI_API_KEY", "quota_scope": "gemini-project"}, {"env": "GEMINI_API_KEY_2", "quota_scope": "gemini-project"}]},
+    {"name": "nvidia", "kind": "openai", "model": "nvidia/nemotron-nano-12b-v2-vl", "base_url": "https://integrate.api.nvidia.com/v1", "supports_images": true,
+     "keys": [{"env": "NVIDIA_API_KEY", "quota_scope": "nvidia-account"}, {"env": "NVIDIA_API_KEY_2", "quota_scope": "nvidia-account"}]}
+  ]
+}

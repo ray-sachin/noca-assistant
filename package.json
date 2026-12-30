@@ -1,0 +1,9 @@
+{
+  "name": "noca-assistant-checks",
+  "private": true,
+  "scripts": {
+    "check:log": "node scripts/check-log.mjs",
+    "check:privacy": "node scripts/check-privacy.mjs",
+    "test": "python -m unittest discover -s tests -v"
+  }
+}

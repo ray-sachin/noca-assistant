@@ -1,0 +1,4 @@
+{
+  "freefall": {"url": "https://github.com/walidboulanouar/freefall.git", "revision": "97f98bf46f8c0a16b076d06df7ee9cda64954deb", "license": "MIT"},
+  "noca": {"url": "https://github.com/NVIDIA/NOCA.git", "revision": "e95d9cdebf7e19576e6bfa991a8771b59ba02c01", "license": "Apache-2.0"}
+}
