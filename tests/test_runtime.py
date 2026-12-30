@@ -122,7 +122,7 @@ class RuntimeTests(unittest.TestCase):
         self.assertFalse(data["log_sessions"])
         self.assertFalse(data["app_notes"])
         self.assertTrue(Path(data["data_dir"]).resolve().is_relative_to(self.root.resolve()))
-        self.assertTrue(Path(data["runs_dir"]).is_relative_to(self.root))
+        self.assertTrue(Path(data["runs_dir"]).resolve().is_relative_to(self.root.resolve()))
         self.assertTrue(process.terminated)
 
 
